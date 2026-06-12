@@ -4,7 +4,7 @@ Instructions to run the streamlit app
 
 2. download the requirements from requirements.txt file
 
-3. Run the colab file and download the cluster_centroids_norm.pkl, train_df.pkl, train_reduced.npy and umap_reducer.pkl and keep them in the same directory.
+3. Run the colab file and download the cluster_centroids_norm.pkl, train_df.pkl, train_reduced.npy and umap_reducer.pkl and palce them in the same directory.
 
 4. use streamlit run app.py to run the streamlit app
 
